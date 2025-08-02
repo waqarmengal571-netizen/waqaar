@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Waqar Ahmed Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="https://avatars.githubusercontent.com/u/1030825391?v=4" alt="Waqar Ahmed" class="profile-pic">
+    <h1>Waqar Ahmed</h1>
+    <p>Web Developer | Designer | Tech Enthusiast</p>
+    <a href="#contact" class="cta-btn">Hire Me</a>
+  </header>
+
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+      <li>Python</li>
+      <li>Git & GitHub</li>
+      <li>UI/UX Design</li>
+    </ul>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-list">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website to showcase my skills and projects.</p>
+        <a href="https://github.com/waqarmengal571-netizen/waqarahmed" target="_blank">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Blog Platform</h3>
+        <p>A simple blogging platform built with React and Node.js.</p>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input name="name" placeholder="Your Name" required>
+      <input name="email" type="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Waqar Ahmed. All rights reserved.</p>
+  </footer>
+</body>
+</html>
